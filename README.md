@@ -1,51 +1,53 @@
 # H1K iPhone Trio
 
-[浏览产品](https://iphonetrio.2481033.xyz/)　·　[自主对比](https://iphonetrio.2481033.xyz/#compare)　·　[机身细节](https://iphonetrio.2481033.xyz/details/)
+English　·　[简体中文](README.zh-CN.md)
 
-[![iPhone Trio 与 iPhone Trio Max，三折叠，展开就是 16:9。](posters/P01.jpg)](https://iphonetrio.2481033.xyz/)
+[See the product](https://iphonetrio.2481033.xyz/)　·　[Compare](https://iphonetrio.2481033.xyz/#compare)　·　[Design details](https://iphonetrio.2481033.xyz/details/)
 
-![一帧，刚好一屏。](posters/02-ratio.jpg)
+[![iPhone Trio and iPhone Trio Max. Tri-fold. Open it, and it's 16:9.](posters-en/01-home.jpg)](https://iphonetrio.2481033.xyz/)
 
-[![小有乾坤。iPhone Trio 比 iPhone 18 Pro 还小，直到你把它展开。](posters/P02.jpg)](https://iphonetrio.2481033.xyz/compare/#small/Z42)
+![One frame, one full screen.](posters-en/02-ratio.jpg)
 
-[![大可掌握。iPhone Trio Max 折起后，比 iPhone 18 Pro Max 更窄、更短。](posters/P03.jpg)](https://iphonetrio.2481033.xyz/compare/#max/T02)
+[![Small outside, a world inside. iPhone Trio is smaller than iPhone 18 Pro, until you unfold it.](posters-en/03-small.jpg)](https://iphonetrio.2481033.xyz/compare/#small/Z42)
 
-[![两种尺寸，万般满屏。](posters/P04.jpg)](https://iphonetrio.2481033.xyz/#gallery)
+[![Biggest, and still in hand. Folded, iPhone Trio Max is narrower and shorter than iPhone 18 Pro Max.](posters-en/04-max.jpg)](https://iphonetrio.2481033.xyz/compare/#max/T02)
 
-## 下一幕，你来选。
+[![Two sizes. Every scene, edge to edge.](posters-en/05-gallery.jpg)](https://iphonetrio.2481033.xyz/#gallery)
+
+## Your next scene. Your call.
 
 | iPhone Trio | iPhone Trio Max |
 | --- | --- |
-| [![iPhone Trio 实际显示对比](posters/06-small.jpg)](https://iphonetrio.2481033.xyz/compare/#small/Z42) | [![iPhone Trio Max 实际显示对比](posters/07-max.jpg)](https://iphonetrio.2481033.xyz/compare/#max/T02) |
-| 双机对比 | 五机对比 |
-| [![双机对比](posters/08-pair.jpg)](https://iphonetrio.2481033.xyz/compare/#pair/B19) | [![五机对比](posters/09-five.jpg)](https://iphonetrio.2481033.xyz/compare/#five/V01) |
+| [![iPhone Trio at actual size](posters-en/06-small.jpg)](https://iphonetrio.2481033.xyz/compare/#small/Z42) | [![iPhone Trio Max at actual size](posters-en/07-max.jpg)](https://iphonetrio.2481033.xyz/compare/#max/T02) |
+| Two phones | All five |
+| [![Two phones](posters-en/08-pair.jpg)](https://iphonetrio.2481033.xyz/compare/#pair/B19) | [![All five](posters-en/09-five.jpg)](https://iphonetrio.2481033.xyz/compare/#five/V01) |
 
-## 机身细节
+## Design details
 
-| 内屏转角 | 铰链侧 |
+| Inner screen corner | Hinge side |
 | --- | --- |
-| ![内屏转角](details/D01.jpg) | ![铰链侧](details/D02.jpg) |
-| 折叠接缝 | 侧键 |
-| ![折叠接缝](details/D03.jpg) | ![侧键](details/D04.jpg) |
-| 外屏转角 | 玻璃与金属 |
-| ![外屏转角](details/D05.jpg) | ![玻璃与金属](details/D06.jpg) |
-| 折叠下沿 | 音量键 |
-| ![折叠下沿](details/D07.jpg) | ![音量键](details/D08.jpg) |
+| ![Inner screen corner](details/D01.jpg) | ![Hinge side](details/D02.jpg) |
+| Fold seam | Side button |
+| ![Fold seam](details/D03.jpg) | ![Side button](details/D04.jpg) |
+| Outer screen corner | Glass and metal |
+| ![Outer screen corner](details/D05.jpg) | ![Glass and metal](details/D06.jpg) |
+| Folded bottom edge | Volume buttons |
+| ![Folded bottom edge](details/D07.jpg) | ![Volume buttons](details/D08.jpg) |
 
-[4K 图片](https://iphonetrio.2481033.xyz/details/)　·　[透明机框 PNG](frames/)
+[4K images](https://iphonetrio.2481033.xyz/details/)　·　[Transparent frame PNGs](frames/)
 
-**hormOnEpunk**　[微博](https://www.weibo.com/u/8359833103) · [哔哩哔哩](https://space.bilibili.com/360164250) · [抖音](https://www.douyin.com/user/MS4wLjABAAAAAjI4YD7UjsN8WsyAqS8c-h20smXclq-YTvnumrQt6jjjvv23NyRhwWgpf0-s5ymo) · [小红书](https://www.xiaohongshu.com/user/profile/69607d9d000000000300d7d3) · [X](https://x.com/HEpunk50700) · [YouTube](https://www.youtube.com/@hormOnEpunk) · [TikTok](https://www.tiktok.com/@hormonepunk) · [Instagram](https://www.instagram.com/hormonepunk/) · [GitHub](https://github.com/hormOnEpunk)
+**hormOnEpunk**　[Weibo](https://www.weibo.com/u/8359833103) · [Bilibili](https://space.bilibili.com/360164250) · [Douyin](https://www.douyin.com/user/MS4wLjABAAAAAjI4YD7UjsN8WsyAqS8c-h20smXclq-YTvnumrQt6jjjvv23NyRhwWgpf0-s5ymo) · [RedNote](https://www.xiaohongshu.com/user/profile/69607d9d000000000300d7d3) · [X](https://x.com/HEpunk50700) · [YouTube](https://www.youtube.com/@hormOnEpunk) · [TikTok](https://www.tiktok.com/@hormonepunk) · [Instagram](https://www.instagram.com/hormonepunk/) · [GitHub](https://github.com/hormOnEpunk)
 
-## 创意说明
+## About this concept
 
 H1K iPhone Trio · Designed by hormOnEpunk with GPT-6.3 Astra
 
-hormOnEpunk 基于 iPhone Duo 创意设计，此创意免费给予 Apple 公司使用。
+Designed by hormOnEpunk, inspired by iPhone Duo. This idea is free for Apple to use.
 
-本页为独立概念设计。机身与屏幕尺寸均为设计推演，实际显示面积按同一幅 16:9 画面的可见区域计算。
+This is an independent concept. Body and screen sizes are design estimates. Display area is measured as the visible part of the same 16:9 frame.
 
-免费使用范围仅限本项目的原创设计。影视、赛事、游戏及演出画面仅作显示效果演示，相关权利归各自权利人所有。
+The free-use offer covers only the original design in this project. Film, TV, sports, game and stage images are shown for display comparison only. All rights belong to their owners.
 
-## 支持我的研究
+## Support my research
 
-如果你喜欢这项设计，欢迎赞助我的个人产品研究。我希望能用更多时间，试出下一件值得做的产品。
+If you like this design, you can sponsor my independent product research. It gives me more time to find the next product worth making.
